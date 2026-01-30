@@ -157,9 +157,11 @@ class LeggedRobotCfg(BaseConfig):
 
             joint_power=-2e-5
             smoothness=-0.01
-            # feet_clearance=-0.01
+            # feet_clearance=-0.05  # [2026-01-30 16:14] 禁用: 奖励函数实现有bug，会导致NaN
             power_distribution=-10e-6
             # feet_clearance = -0.01
+            # [2026-01-30 16:14] 改用collision惩罚，更稳定
+            collision = -0.5  # 原值: 注释掉，新值: -0.5
 
             
 
